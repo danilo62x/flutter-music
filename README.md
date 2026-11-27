@@ -4,7 +4,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE) ![Free](https://img.shields.io/badge/price-free-brightgreen)
 
-Flutter Music is a free music streaming UI template built with Flutter 3.44 and Material 3. It has 8 screens with light and dark themes: a now playing screen with cover art and playback controls, a library home with recommendations, a playlist page, search by genres and moods, artist and album pages, a reorderable play queue, and a profile with settings for audio quality and downloads. A persistent mini player sits above the 3-tab navigation shell, and the cover art is generated with gradients, so there are no image assets to license. There is no audio engine dependency: playback state (current track, position, queue) is simulated in the player view model, which is where a package such as just_audio would plug in. All data is local mock data seeded from `lib/data/seed/seed_data.dart`. It is part of the free tier of the [template.dev.br](https://template.dev.br) catalog.
+Flutter Music is a free music streaming UI template built with Flutter 3.44 and Material 3. It has 8 screens with light and dark themes: a now playing screen with cover art and playback controls, a library home with recommendations, a playlist page, search by genres and moods, artist and album pages, a reorderable play queue, and a profile with settings for audio quality and downloads. A persistent mini player sits above the 3-tab navigation shell, and the cover art is generated with gradients, so there are no image assets to license. There is no audio engine dependency: playback state (current track, position, queue) is simulated in the player view model, which is where a package such as just_audio would plug in. All data is local mock data seeded from `lib/data/seed/seed_data.dart`.
 
 ## Screens
 
@@ -106,13 +106,9 @@ Change `seed` to re-skin the app: `ColorScheme.fromSeed` derives every surface a
 
 MVVM with provider. Each screen has a `ChangeNotifier` view model under `lib/ui/features/<feature>/view_models/`, provided through `ChangeNotifierProvider` in `lib/core/router.dart` and the root scaffold. `AppRouter` is constructed with a shared `TrackRepository` (see `app.dart`), so the player state is the same across the now playing screen, the queue and the mini player. Repositories return mock data from `lib/data/seed/seed_data.dart` through the API-shaped services in `lib/data/services/`.
 
-## Support this project
-
-This template is free and MIT licensed. Donations keep the free templates maintained and updated to new Flutter releases: https://template.dev.br/doar?template=flutter-music
-
 ## More templates
 
-The full catalog, free and premium, is at https://template.dev.br.
+More free templates (admin dashboards, vertical systems and Flutter apps): https://github.com/danilo62x?tab=repositories
 
 ## License
 
